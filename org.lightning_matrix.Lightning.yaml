@@ -281,8 +281,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/lightning-matrix/lightning.git
-        tag: v0.11.0
-        commit: 8233cdb2dea045c281f07d89e2e16f8ff8a68fb0
+        tag: v0.11.1
+        commit: 9ab7fed6684c449b52af823fabaf5c6df447c900
         x-checker-data:
           type: git
           tag-pattern: '^v([\d.]+)$'
